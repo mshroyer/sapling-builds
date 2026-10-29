@@ -14,7 +14,7 @@ jobs:
     uses: ./.github/workflows/sapling.yml
     with:
       commit: ${{ inputs.commit }}
-      test: true
+      test: false  # We're using official releases, no need for our own tests
 
   release:
     needs: sapling
